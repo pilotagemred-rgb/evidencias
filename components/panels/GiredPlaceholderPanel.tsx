@@ -37,7 +37,7 @@ export function GiredPlaceholderPanel({
             <div key={file.id} style={{ border: "1px solid #e2e8f0", borderRadius: "8px", overflow: "hidden", padding: "12px", backgroundColor: "#fff" }}>
               <div style={{ position: "relative", paddingTop: "56.25%", borderRadius: "6px", overflow: "hidden", backgroundColor: "#000" }}>
                 <iframe
-                  src={`https://drive.google.com/file/d/${file.id}/preview`}
+                  src={`https://drive.google.com/file/d/${file.id}/view`}
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", border: 0 }}
                   allow="autoplay"
                 />
