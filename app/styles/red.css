@@ -430,8 +430,10 @@ html, body {
 .main:not([data-view="default"]) .intro-illustration-box { display: none !important; }
 .main:not([data-view="default"]) .illustrations-section { display: flex !important; }
 
-.main[data-view="ea-oq"] #panel-ea-oq,
-.main[data-view="ea-sas"] #panel-ea-sas,
+.main[data-view="sobre-oq"] #panel-ea-oq,
+.main[data-view="sobre-sas"] #panel-ea-sas {
+    display: flex !important;
+}
 .main[data-view="pilotagem-protocolo"] #panel-pilotagem-protocolo,
 .main[data-view="pilotagem-tabela"] #panel-pilotagem-tabela,
 .main[data-view="pilotagem-links"] #panel-pilotagem-links,
